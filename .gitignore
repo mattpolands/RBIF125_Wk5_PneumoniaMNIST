@@ -1,0 +1,24 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Model checkpoints and saved weights
+*.pth
+*.pt
+*.ckpt
+
+# Downloaded datasets and generated results
+data/
+datasets/
+results/
+
+# macOS files
+.DS_Store
